@@ -1,0 +1,855 @@
+.action1{
+height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 38, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 280vh;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.action1:hover{
+    content-visibility: visible;
+}
+.action2{
+    height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 30, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 280vh;
+    margin-left: 20%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.action2:hover{
+    content-visibility: visible;
+}
+.action3{
+   height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 0, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 280vh;
+    margin-left: 40%; 
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.action3:hover{
+    content-visibility: visible;
+}
+.action4{
+   height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 0, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 280vh;
+    margin-left: 60%; 
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.action4:hover{
+    content-visibility: visible;
+}
+.action5{
+   height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 30, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 280vh;
+    margin-left: 80%; 
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.action5:hover{
+    content-visibility: visible;
+}
+
+
+/* ----------------------the design of romance movies------------------------------ */
+
+
+.indian1{
+height: 50vh;
+    width: 35vh;
+    background-color: rgb(0, 255, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 345vh;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.indian1:hover{
+    content-visibility: visible;
+}
+.indian2{
+   height: 50vh;
+    width: 35vh;
+    background-color: rgb(0, 195, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 345vh;
+    margin-left: 20%;  
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.indian2:hover{
+    content-visibility: visible;
+}
+.indian3{
+     height: 50vh;
+    width: 35vh;
+    background-color: rgb(0, 195, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 345vh;
+    margin-left: 40%; 
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.indian3:hover{
+    content-visibility: visible;
+}
+.indian4{
+  height: 50vh;
+    width: 35vh;
+    background-color: rgb(0, 225, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 345vh;
+    margin-left: 60%;  
+     border-color: green; 
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.indian4:hover{
+    content-visibility: visible;
+}
+.indian5{
+   height: 50vh;
+    width: 35vh;
+    background-color: rgb(0, 217, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 345vh;
+    margin-left: 80%;  
+     border-color: green; 
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.indian5:hover{
+    content-visibility: visible;
+}
+
+/* ------------------the design of cartoon movies--------------------------------- */
+.cartoon1{
+height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 0, 242);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 410vh;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.cartoon1:hover{
+    content-visibility: visible;
+}
+.cartoon2{
+  height: 50vh;
+    width: 35vh;
+    background-color: rgb(183, 0, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 410vh;
+    margin-left: 20%;  
+     border-color: green;
+      cursor: pointer; 
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.cartoon2:hover{
+    content-visibility: visible;
+}
+.cartoon3{
+      height: 50vh;
+    width: 35vh;
+    background-color: rgb(225, 0, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 410vh;
+    margin-left: 40%; 
+     border-color: green; 
+      cursor: pointer; 
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.cartoon3:hover{
+    content-visibility: visible;
+}
+.cartoon4{
+    height: 50vh;
+    width: 35vh;
+    background-color: rgb(234, 0, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 410vh;
+    margin-left: 60%; 
+     border-color: green;  
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.cartoon4:hover{
+    content-visibility: visible;
+}
+.cartoon5{
+    height: 50vh;
+    width: 35vh;
+    background-color: rgb(212, 0, 255);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 410vh;
+    margin-left: 80%; 
+     border-color: green; 
+      cursor: pointer; 
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.cartoon5:hover{
+    content-visibility: visible;
+}
+
+
+/* ----------------------the design of scifi movies------------------------------ */
+
+.scifi1{
+height: 50vh;
+    width: 35vh;
+    background-color: greenyellow;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 475vh;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.scifi1:hover{
+    content-visibility: visible;
+}
+.scifi2{
+  height: 50vh;
+    width: 35vh;
+    background-color: greenyellow;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 475vh;
+    margin-left: 20%; 
+     border-color: green;  
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.scifi2:hover{
+    content-visibility: visible;
+}
+.scifi3{
+    height: 50vh;
+    width: 35vh;
+    background-color: greenyellow;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 475vh;
+    margin-left: 40%; 
+     border-color: green;  
+      cursor: pointer; 
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.scifi3:hover{
+    content-visibility: visible;
+}
+.scifi4{
+ height: 50vh;
+    width: 35vh;
+    background-color: greenyellow;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 475vh;
+    margin-left: 60%; 
+     border-color: green; 
+      cursor: pointer; 
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.scifi4:hover{
+    content-visibility: visible;
+}
+.scifi5{
+ height: 50vh;
+    width: 35vh;
+    background-color: greenyellow;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 475vh;
+    margin-left: 80%; 
+    border-color: green;  
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+        
+}
+.scifi5:hover{
+    content-visibility: visible;
+}
+
+/*------------------------ the design of horror movies-------------------------- */
+
+.horror1{
+height: 50vh;
+    width: 35vh;
+    background-color: khaki;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 540vh;
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.horror1:hover{
+    content-visibility: visible;
+}
+.horror2{
+  height: 50vh;
+    width: 35vh;
+    background-color: khaki;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 540vh;
+    margin-left: 20%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.horror2:hover{
+    content-visibility: visible;
+}
+.horror3{
+    height: 50vh;
+    width: 35vh;
+    background-color: khaki;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 540vh;
+    margin-left: 40%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.horror3:hover{
+    content-visibility: visible;
+}
+.horror4{
+    height: 50vh;
+    width: 35vh;
+    background-color: khaki;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 540vh;
+    margin-left: 60%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px; 
+      content-visibility: hidden; 
+}
+.horror4:hover{
+    content-visibility: visible;
+}
+.horror5{
+   height: 50vh;
+    width: 35vh;
+    background-color: khaki;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 540vh;
+    margin-left: 80%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px; 
+      content-visibility: hidden; 
+}
+.horror5:hover{
+    content-visibility: visible;
+}
+
+
+/* ---------------------------the design of drama movies------------------------- */
+
+.drama1{
+height: 50vh;
+    width: 35vh;
+    background-color: orange;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 605vh;
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.drama1:hover{
+    content-visibility: visible;
+}
+.drama2{
+   height: 50vh;
+    width: 35vh;
+    background-color: orange;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 605vh;
+    margin-left: 20%; 
+    border-color: green;  
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.drama2:hover{
+    content-visibility: visible;
+}
+.drama3{
+       height: 50vh;
+    width: 35vh;
+    background-color: orange;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 605vh;
+    margin-left: 40%;
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px; 
+      content-visibility: hidden;
+}
+.drama3:hover{
+    content-visibility: visible;
+}
+.drama4{
+   height: 50vh;
+    width: 35vh;
+    background-color: orange;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 605vh;
+    margin-left: 60%; 
+    border-color: green;
+     cursor: pointer;  
+      border-width: 0.5px; 
+      content-visibility: hidden; 
+}
+.drama4:hover{
+    content-visibility: visible;
+}
+.drama5{
+   height: 50vh;
+    width: 35vh;
+    background-color: orange;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 605vh;
+    margin-left: 80%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.drama5:hover{
+    content-visibility: visible;
+}
+
+
+/* --------------------------the design of comedy movies -----------------------------------*/
+
+
+.comedy1{
+height: 50vh;
+    width: 35vh;
+    background-color: wheat;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 670vh;
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.comedy1:hover{
+    content-visibility: visible;
+}
+.comedy2{
+    height: 50vh;
+    width: 35vh;
+    background-color: wheat;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 670vh;
+    margin-left: 20%;  
+    border-color: green;
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.comedy2:hover{
+    content-visibility: visible;
+}
+.comedy3{
+          height: 50vh;
+    width: 35vh;
+    background-color: wheat;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 670vh;
+    margin-left: 40%; 
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.comedy3:hover{
+    content-visibility: visible;
+}
+.comedy4{
+    height: 50vh;
+    width: 35vh;
+    background-color: wheat;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 670vh;
+    margin-left: 60%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.comedy4:hover{
+    content-visibility: visible;
+}
+.comedy5{
+    height: 50vh;
+    width: 35vh;
+    background-color: wheat;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 670vh;
+    margin-left: 80%; 
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.comedy5:hover{
+    content-visibility: visible;
+}
+
+/* ------------------------------the design of other movies -------------------------*/
+
+
+.other1{
+height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 735vh;
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.other1:hover{
+    content-visibility: visible;
+}
+.other2{
+  height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 735vh;
+    margin-left: 20%; 
+    border-color: green;  
+     cursor: pointer;
+      border-width: 0.5px; 
+      content-visibility: hidden;
+}
+.other2:hover{
+    content-visibility: visible;
+}
+.other3{
+         height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 735vh;
+    margin-left: 40%; 
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.other3:hover{
+    content-visibility: visible;
+}
+.other4{
+    height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 735vh;
+    margin-left: 60%;
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.other4:hover{
+    content-visibility: visible;
+}
+.other5{
+  height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 735vh;
+    margin-left: 80%; 
+    border-color: green; 
+     cursor: pointer; 
+      border-width: 0.5px; 
+      content-visibility: hidden;
+}
+.other5:hover{
+    content-visibility: visible;
+}
+.oth1{
+height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 800vh;
+    border-color: green;
+     cursor: pointer; 
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.oth1:hover{
+    content-visibility: visible;
+}
+.oth2{
+height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 800vh;
+    margin-left: 20%; 
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.oth2:hover{
+    content-visibility: visible;
+}
+.oth3{
+    height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 800vh;
+    margin-left: 40%; 
+    border-color: green;
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.oth3:hover{
+    content-visibility: visible;
+}
+.oth4{
+ height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 800vh;
+    margin-left: 60%;
+    border-color: green;
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.oth4:hover{
+    content-visibility: visible;
+}
+.oth5{
+ height: 50vh;
+    width: 35vh;
+    background-color: firebrick;
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 800vh;
+    margin-left: 80%; 
+    border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.oth5:hover{
+    content-visibility: visible;
+}
+#play{
+    background-color: red;
+    color: white;
+    align-items: center;
+    padding: 2vh;
+    font-size: x-large;
+    border-radius: 50%;
+    text-align: center;
+    position: absolute;
+    margin-top: 20vh;
+    margin-left: 13vh;
+    cursor: pointer;
+     border-width: 0.5px;
+     
+}
+i{
+    /* position: absolute; */
+}
+section{
+    transition: all ease 1.5s;
+}
+section:hover{
+padding: 1vh;
+box-shadow: 7px 7px 7px 7px green;
+
+}

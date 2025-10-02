@@ -1,0 +1,306 @@
+body{
+    position: relative;
+    background-image: url(green-velvet-chair-on-green-photo.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-x:none;
+
+}
+/* the heading and home page designings */
+.header{
+    background-color: rgb(0, 0, 0);
+    height: 14vh;
+    padding: 0;
+    width: 101.6%;
+    margin-top:-1.2vh;
+    margin-left: -2vh;
+    z-index: 5;
+    position: fixed;
+    /* position: relative; */
+
+}
+.home{
+    cursor: pointer;
+    border: none;
+    transition: all 2s ease;
+    position: relative;
+}
+.home:hover{
+    padding: 1.5vh;
+}
+.searchbar{
+    height:7vh;
+    width: 55vh;
+    margin-left: 27%;
+    margin-top: 1.5vh;
+    position: absolute;
+    border-radius: 1vh 1vh 1vh 1vh;
+    border-color: green green green green;
+    border-width: 0.5vh;
+    background-color: transparent;
+    outline: none;
+    color: white;
+}
+.whatsapp{
+    color: white;
+    margin-left: 72%;
+    margin-top: -12vh;
+    background-color: green;
+    height: 6vh;
+    width: 40vh;
+    border-radius: 2px 2px 2px 2px;
+    cursor: pointer;
+}
+.bar{
+    background-color: green;
+    color: white;
+    margin-left: 95%;
+    margin-top:-9vh;
+    height: 6vh;
+    position: fixed;
+    width: 8vh;
+    border: none;
+    cursor: pointer;
+    
+   
+}
+h2{
+    color: white;
+    padding: 2vh;
+    position: absolute;
+    margin-top: 28vh;
+}
+p{
+    color: white;
+    width: 70vh;
+    margin-top: 36vh;
+    position: absolute;
+}
+.agasobanuyetop1{
+    height: 50vh;
+    width: 30vh;
+    background-image:url(titanic2.jpg);
+    border-radius: 2vh 2vh 2vh 2vh;
+    margin-left: 50%;
+    border: solid;
+    border-color: green;
+    top: -19vh;
+    position: relative;
+    rotate: -6deg;
+    transition: all ease 0.5s;
+    cursor: pointer;
+    content-visibility: hidden;
+    
+}
+.agasobanuyetop1:hover{
+    padding: 1.5vh;
+    z-index: 4;
+    box-shadow: 0 10px 10px 0px greenyellow;
+    content-visibility: visible;
+}
+.agasobanuyetop2{
+    height: 50vh;
+    width: 30vh;
+    background-image:url(MATILIDA.jpg);
+    border-radius: 2vh 2vh 2vh 2vh;
+    margin-left: 70%;
+    border: solid;
+    border-color: green;
+    margin-top: -70vh;
+    position: absolute;
+    transition: all ease 0.5s;
+    cursor: pointer;
+    content-visibility: hidden;
+}
+.agasobanuyetop2:hover{
+    z-index: 4;
+    padding: 1.5vh;
+    cursor: pointer;
+    box-shadow: 0 10px 10px 0px greenyellow;
+    content-visibility: visible;
+}
+.agasobanuyetop3{
+    height: 50vh;
+    width: 30vh;
+    background-image:url(Moana_2_poster.jpg);
+    border-radius: 2vh 2vh 2vh 2vh;
+    margin-left: 85%;
+    border: solid;
+    border-color: green;
+    margin-top: -70vh;
+    position: absolute;
+    rotate: 6deg;
+    transition: all ease 0.5s;
+    cursor: pointer;
+    content-visibility: hidden;
+}
+.agasobanuyetop3:hover{
+    padding: 1.5vh;
+    box-shadow: 0 10px 10px 0px greenyellow;
+    content-visibility: visible;
+}
+.agas{
+    position: absolute;
+    top: 37vh;
+    left: 65%;
+}
+.trailer{
+    color: white;
+    z-index: 4;
+    position: absolute;
+    margin-top: 50vh;
+    background-color: green;
+    height: 7vh;
+    width: 20vh;
+    cursor: pointer;
+    border: none;
+    border-radius: 2vh 2vh 2vh 2vh;
+}
+.watch1{
+    color: white;
+    background-color: green;
+    margin-top: 34vh;
+    height: 4vh;
+    width: 14vh;
+    border: none;
+    border-radius: 1vh 1vh 1vh 1vh;
+    cursor: pointer;
+    margin-left: 5vh;
+    opacity: 1;
+    transition: all ease 2s;
+    
+}
+.watch1:hover{
+    opacity: 1;
+     padding:1.5vh ;
+}
+.watch2{
+    color: white;
+    background-color: green;
+      margin-top: 34vh;
+      margin-left: 5vh;
+      height: 4vh;
+    width: 14vh;
+    border: none;
+    border-radius: 1vh 1vh 1vh 1vh;
+    cursor: pointer;
+    opacity: 1;
+    transition: all ease 2s;
+}
+.watch2:hover{
+    opacity: 1;
+    padding:1.5vh ;
+}
+.watch3{
+    color: white;
+    background-color: green;
+    margin-top: 34vh;
+    height: 4vh;
+    width: 14vh;
+    border: none;
+    border-radius: 1vh 1vh 1vh 1vh;
+    cursor: pointer;
+    opacity: 1;
+    margin-left: 5vh;
+    transition: all ease 2s;
+    
+}
+.watch3:hover{
+    opacity: 1;
+     
+     padding:1.5vh ;
+}
+.catename{
+    background-color: black;
+    z-index: 2;
+    height: 37vh;
+    width: 197.5vh;
+    margin-top: 75vh;
+    position: absolute;
+   
+}
+h1{
+    color: white;
+}
+.recentname{
+    color:white;
+    position: absolute;
+    margin-top: 50vh;
+    z-index: 4;
+}
+.hotname{
+    color: white;
+    position: absolute;
+    margin-top: 115vh;
+    z-index: 4;
+}
+.actionname{
+    color: white;
+    position: absolute;
+    margin-top:180vh ;
+}
+.indianname{
+    color: white;
+    position: absolute;
+    margin-top: 245vh;
+}
+.romancename{
+    color: white;
+    position: absolute;
+    margin-top: 310vh;
+}
+.cartoonname{
+    color: white;
+    position: absolute;
+    margin-top: 375vh;
+}
+.scifiname{
+    color: white;
+    position: absolute;
+    margin-top: 440vh;
+}
+.horrorname{
+ color: white;
+ position: absolute;
+ margin-top:505vh ;
+}
+.dramaname{
+color: white;
+position: absolute;
+margin-top:570vh ;
+}
+.comedyname{
+color: white;
+position: absolute;
+margin-top:635vh ;
+}
+.othername{
+color: white;
+position: absolute;
+margin-top:700vh ;
+}
+.searchbtn{
+    color: white;
+    background-color: green;
+    height: 7vh;
+    width: 6vh;
+    border: none;
+    border-end-end-radius:  0.5vh;
+    position: absolute;
+    margin-left: 53.5%;
+    margin-top: 1.5vh;
+    cursor: pointer;
+}
+#playing{
+    color: white;
+    background-color: red;
+    font-size: 4vh;
+    position: absolute;
+    margin-top: 19vh;
+    border-radius: 50%;
+    padding: 1.3vh;
+    margin-left: -5vh;
+}
+
+    
+

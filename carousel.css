@@ -1,0 +1,322 @@
+body{
+    background-color: black;
+    
+}
+/* --------------------------------the design of the trendings------------------------------ */
+.trend1{
+    height: 50vh;
+    width: 35vh;
+    background-image: url(vikings.jpg);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 85vh;
+     border-color: green;
+     cursor: pointer;
+     border-width: 0.5px;
+     content-visibility: hidden;
+     
+      
+    
+}
+.trend1:hover{
+     content-visibility:visible ;
+}
+.trend2{
+       height: 50vh;
+    width: 35vh;
+    background-image: url(vikings.jpg);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 85vh;
+    margin-left: 20%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+    
+}
+.trend2:hover{
+     content-visibility: visible;
+}
+.trend3{
+       height: 50vh;
+    width: 35vh;
+    background-image: url(vikings.jpg);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 85vh;
+    margin-left: 40%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+
+}
+.trend3:hover{
+     content-visibility: visible;
+}
+.trend4{
+       height: 50vh;
+    width: 35vh;
+    background-image: url(vikings.jpg);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 85vh;
+    margin-left: 60%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.trend4:hover{
+content-visibility: visible;
+}
+.trend5{
+       height: 50vh;
+    width: 35vh;
+    background-image: url(vikings.jpg);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 85vh;
+    margin-left: 80%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.trend5:hover{
+     content-visibility: visible;
+}
+
+
+
+
+
+
+/* ----------------------------------the design of recent movies-------------------- */
+
+.recent1{
+    height: 50vh;
+    width: 35vh;
+    background-color: rgb(243, 220, 11);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 150vh;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+     
+}
+.recent1:hover{
+     content-visibility: visible;
+}
+.recent2{
+ height: 50vh;
+    width: 35vh;
+    background-color: rgb(244, 248, 10);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 150vh;
+    margin-left: 20%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.recent2:hover{
+     content-visibility: visible;
+}
+.recent3{
+  height: 50vh;
+    width: 35vh;
+    background-color: rgb(211, 208, 25);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 150vh;
+    margin-left: 40%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.recent3:hover{
+     content-visibility: visible;
+}
+
+.recent4{
+  height: 50vh;
+    width: 35vh;
+    background-color: rgb(216, 213, 31);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 150vh;
+    margin-left: 60%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.recent4:hover{
+     content-visibility: visible;
+}
+
+.recent5{
+ height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 217, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 150vh;
+    margin-left: 80%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.recent5:hover{
+     content-visibility: visible;
+}
+
+
+/* ----------------------------------------------the design of hot seasons------------------- */
+
+.hot1{
+ height: 50vh;
+    width: 35vh;
+    background-color: rgb(60, 255, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 215vh;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.hot2{
+height: 50vh;
+    width: 35vh;
+    background-color: rgb(43, 255, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 215vh;
+    margin-left: 20%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.hot2:hover{
+     content-visibility: visible;
+}
+.hot3{
+ height: 50vh;
+    width: 35vh;
+    background-color: rgb(21, 255, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 215vh;
+    margin-left: 40%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.hot3:hover{
+     content-visibility: visible;
+}
+.hot4{
+height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 251, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 215vh;
+    margin-left: 60%;
+     border-color: green;
+      cursor: pointer;
+       border-width: 0.5px;
+       content-visibility: hidden;
+}
+.hot4:hover{
+     content-visibility: visible;
+}
+.hot5{
+  height: 50vh;
+    width: 35vh;
+    background-color: rgb(255, 230, 0);
+    z-index: 3;
+    border: solid;
+    border-radius: 2vh 2vh 2vh 2vh;
+    position: absolute;
+    margin-top: 215vh;
+    margin-left: 80%; 
+     border-color: green; 
+     cursor: pointer;
+      border-width: 0.5px;
+      content-visibility: hidden;
+}
+.hot5:hover{
+     content-visibility: visible;
+}
+.hot1:hover{
+     content-visibility: visible;
+}
+#carouselnext{
+ position: absolute;
+ color: white;
+ background-color: transparent;
+ z-index: 4;
+ margin-left: 97%;
+ font-size: 3vh;
+ padding: 1.5vh;
+ border: solid 2px green;
+ height: 2vh;
+ cursor: pointer;
+}
+#carouselprev{
+     position: absolute;
+     color: white;
+     background-color: transparent;
+     z-index: 4;
+     margin-left: 93.5%;
+     font-size: 3vh;
+     padding: 1.5vh;
+     border: solid 2px green;
+     height: 2vh;
+     cursor: pointer;
+}
+
+
+
+
+
+
